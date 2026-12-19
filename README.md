@@ -17,13 +17,13 @@ The application helps users record expenses, monitor their monthly spending, man
 ## Screenshots
 
 ### Dashboard
-![SpendSmart Dashboard](Screenshots/Dashboard.png)
+![SpendSmart Dashboard](SpendSmart/Screenshots/Dashboard.png)
 
 ### Category Management
-![SpendSmart Categories](Screenshots/Categories.png)
+![SpendSmart Categories](SpendSmart/Screenshots/Categories.png)
 
 ### Reports
-![SpendSmart Reports](Screenshots/Reports.png)
+![SpendSmart Reports](SpendSmart/Screenshots/Reports.png)
 
 ## Technologies Used
 
